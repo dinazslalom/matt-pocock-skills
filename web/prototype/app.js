@@ -1,12 +1,12 @@
 // Three variants of the match companion, switchable via ?variant= on this prototype-only page.
 const matches = [
-  { id: 1, opponent: "Brighton", competition: "Premier League", home: true, kickoff: "2026-08-15T14:00:00Z", venue: "Anfield", status: "final", score: "2–1", service: "Peacock", serviceUrl: "https://www.peacocktv.com/", checked: "2026-08-15T19:20:00Z" },
-  { id: 2, opponent: "Newcastle", competition: "Premier League", home: false, kickoff: "2026-09-20T15:30:00Z", venue: "St James’ Park", status: "final", score: "1–1", service: "Peacock", serviceUrl: "https://www.peacocktv.com/", checked: "2026-09-20T18:10:00Z" },
-  { id: 3, opponent: "Atlético Madrid", competition: "Champions League", home: true, kickoff: "2026-10-21T19:00:00Z", venue: "Anfield", status: "final", score: "3–2", service: "Paramount+", serviceUrl: "https://www.paramountplus.com/", checked: "2026-10-21T22:00:00Z" },
-  { id: 4, opponent: "West Ham", competition: "Premier League", home: true, kickoff: "2026-12-19T17:30:00Z", venue: "Anfield", status: "upcoming", service: "Peacock", serviceUrl: "https://www.peacocktv.com/", changed: "Kickoff changed", checked: "2026-12-14T16:30:00Z" },
+  { id: 1, opponent: "Brighton", competition: "Premier League", home: true, kickoff: "2026-08-15T14:00:00Z", venue: "Anfield", status: "final", score: "2–1", service: "Peacock", checked: "2026-08-15T19:20:00Z" },
+  { id: 2, opponent: "Newcastle", competition: "Premier League", home: false, kickoff: "2026-09-20T15:30:00Z", venue: "St James’ Park", status: "final", score: "1–1", service: "Peacock", checked: "2026-09-20T18:10:00Z" },
+  { id: 3, opponent: "Atlético Madrid", competition: "Champions League", home: true, kickoff: "2026-10-21T19:00:00Z", venue: "Anfield", status: "final", score: "3–2", service: "Paramount+", checked: "2026-10-21T22:00:00Z" },
+  { id: 4, opponent: "West Ham", competition: "Premier League", home: true, kickoff: "2026-12-19T17:30:00Z", venue: "Anfield", status: "upcoming", service: "Peacock", changed: "Kickoff changed", checked: "2026-12-14T16:30:00Z" },
   { id: 5, opponent: "Fulham", competition: "Premier League", home: true, kickoff: "2027-01-06T20:00:00Z", venue: "Anfield", status: "upcoming", service: null, checked: "2026-12-14T16:30:00Z" },
   { id: 6, opponent: "Wolves", competition: "FA Cup", home: true, kickoff: null, dateHint: "New date to be announced", venue: "Anfield", status: "postponed", service: null, checked: "2026-12-14T16:30:00Z" },
-  { id: 7, opponent: "Atalanta", competition: "Champions League", home: false, kickoff: null, dateHint: "February 2027 · time not confirmed yet", venue: null, status: "upcoming", service: "Paramount+", serviceUrl: "https://www.paramountplus.com/", checked: "2026-12-14T16:30:00Z" },
+  { id: 7, opponent: "Atalanta", competition: "Champions League", home: false, kickoff: null, dateHint: "February 2027 · time not confirmed yet", venue: null, status: "upcoming", service: "Paramount+", checked: "2026-12-14T16:30:00Z" },
   { id: 8, opponent: "Chelsea", competition: "Premier League", home: false, kickoff: "2027-03-15T20:00:00Z", venue: "Stamford Bridge", status: "upcoming", service: null, checked: "2026-12-14T16:30:00Z" },
   { id: 9, opponent: "Tottenham", competition: "Premier League", home: true, kickoff: null, dateHint: "May 2027 · time not confirmed yet", venue: "Anfield", status: "upcoming", service: null, checked: "2026-12-14T16:30:00Z" },
 ];
@@ -77,7 +77,7 @@ function serviceText(match) {
 
 function serviceLink(match, className = "service-link") {
   return match.service
-    ? `<a class="${className}" href="${match.serviceUrl}" target="_blank" rel="noopener noreferrer" aria-label="Open ${match.service} website">Open ${match.service} <span aria-hidden="true">↗</span></a>`
+    ? `<button type="button" class="${className}" data-source aria-label="Preview ${match.service} viewing link">Example: open ${match.service} <span aria-hidden="true">↗</span></button>`
     : `<span class="service-pending">${serviceText(match)}</span>`;
 }
 

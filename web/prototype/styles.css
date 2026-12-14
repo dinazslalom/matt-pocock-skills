@@ -26,7 +26,7 @@ h1, h2, h3, p { margin-top: 0; }
 .source-button { padding: 0; border: 0; background: transparent; color: inherit; font-size: .79rem; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 .source-button:hover { opacity: .72; }
 .service-pending { color: #8a5e31; font-weight: 650; }
-.primary-link { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 43px; padding: .7rem 1rem; border-radius: 6px; background: #fff; color: #9d102c; font-size: .8rem; font-weight: 850; text-decoration: none; white-space: nowrap; }
+.primary-link { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 43px; padding: .7rem 1rem; border: 0; border-radius: 6px; background: #fff; color: #9d102c; font-size: .8rem; font-weight: 850; text-decoration: none; white-space: nowrap; }
 .primary-link:hover { background: #fff4f4; }
 .select-label { display: flex; flex-direction: column; gap: .35rem; color: #677176; font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .08em; }
 .select-label select { min-width: 178px; padding: .65rem 2rem .65rem .7rem; border: 1px solid #d8dadd; border-radius: 5px; background: white; color: #202a30; font-size: .82rem; font-weight: 700; text-transform: none; letter-spacing: 0; }
@@ -151,7 +151,7 @@ h1, h2, h3, p { margin-top: 0; }
 .timeline-body h3 { margin: 0 0 .45rem; font-family: Georgia, serif; font-size: 1.42rem; font-weight: 500; letter-spacing: -.04em; }
 .timeline-meta { color: #6d746f; font-size: .76rem; line-height: 1.5; }
 .timeline-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; padding-top: .75rem; border-top: 1px solid #e9e4db; font-size: .76rem; }
-.text-link { color: #aa1b37; font-weight: 800; text-decoration: none; }
+.text-link { padding: 0; border: 0; background: transparent; color: #aa1b37; font-size: inherit; font-weight: 800; text-decoration: none; }
 .timeline-check { margin: .7rem 0 0; color: #9b9b94; font-size: .65rem; }
 .timeline-check .source-button { color: #a61f39; font-size: inherit; }
 .c-aside { position: sticky; top: 2rem; }

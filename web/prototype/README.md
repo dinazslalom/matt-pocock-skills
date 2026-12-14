@@ -13,6 +13,7 @@ make prototype
 Then open <http://localhost:8000/?variant=A>.
 
 All fixtures and viewing assignments are **illustrative only**. This is throwaway design code. It does not fetch match data or verify streaming availability.
+The example service and source buttons open an explanation inside the prototype; they do not claim that a real match is available on that service.
 
 - **A — Matchday:** next match first, then a season list.
 - **B — Fixture board:** dense list with a selected match detail panel.
