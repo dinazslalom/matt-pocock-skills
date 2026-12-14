@@ -2,7 +2,7 @@
 
 **Question:** Which layout makes it easiest to find the next Liverpool match, browse the season, see final scores, and open a confirmed U.S. viewing service?
 
-Three structurally different variants share one page and switch through `?variant=A`, `?variant=B`, or `?variant=C`. The bottom switcher also supports left and right arrow keys.
+Three structurally different variants and the chosen combination share one page. Switch through `?variant=A`, `?variant=B`, `?variant=C`, or `?variant=D`. The bottom switcher also supports left and right arrow keys.
 
 Run from the repository root:
 
@@ -18,5 +18,6 @@ The example service and source buttons open an explanation inside the prototype;
 - **A — Matchday:** next match first, then a season list.
 - **B — Fixture board:** dense list with a selected match detail panel.
 - **C — Season timeline:** chronological story with large match cards.
+- **D — Matchday + timeline (chosen):** A's next-match section above C's date-ordered season timeline.
 
-Compare the mobile and desktop layouts, then choose a variant or describe which parts to combine. The winner will be rebuilt as the real app; this route will stay on the prototype branch.
+The user chose D's combination. It will be rebuilt as the real app; this route will stay on the prototype branch.

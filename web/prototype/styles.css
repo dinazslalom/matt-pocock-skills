@@ -74,6 +74,12 @@ h1, h2, h3, p { margin-top: 0; }
 .compact-checked { width: 100%; color: #8e9799; font-size: .65rem; }
 .compact-checked .source-button { color: #a51b35; font-size: inherit; }
 
+/* D — chosen combination of A's hero and C's date-ordered timeline */
+.variant-d { min-height: 100vh; background: #f3efe8; }
+.d-season { max-width: 980px; padding-top: 3.8rem; }
+.d-timeline { padding-top: .6rem; }
+.d-season .month-heading { color: #a81331; }
+
 /* B — Fixture board */
 .variant-b { min-height: 100vh; color: #e8ebed; background: #0d1820; }
 .variant-b .sample-banner { color: #3e311d; }
@@ -202,6 +208,7 @@ dialog::backdrop { background: #0d1728aa; }
   .a-hero-panel { padding: 1.2rem; }
   .section-width { width: auto; margin: 0 1rem; }
   .a-season { padding-top: 2.5rem; }
+  .d-season { padding-top: 2.5rem; }
   .section-heading { align-items: start; flex-direction: column; gap: 1.2rem; }
   .compact-card { grid-template-columns: 50px minmax(0, 1fr); gap: .8rem; padding: .9rem; }
   .compact-date strong { font-size: 1.55rem; }

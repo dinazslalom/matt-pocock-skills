@@ -1,4 +1,4 @@
-// Three variants of the match companion, switchable via ?variant= on this prototype-only page.
+// Three layouts and the chosen combination, switchable via ?variant= on this prototype-only page.
 const matches = [
   { id: 1, opponent: "Brighton", competition: "Premier League", home: true, kickoff: "2026-08-15T14:00:00Z", venue: "Anfield", status: "final", score: "2–1", service: "Peacock", checked: "2026-08-15T19:20:00Z" },
   { id: 2, opponent: "Newcastle", competition: "Premier League", home: false, kickoff: "2026-09-20T15:30:00Z", venue: "St James’ Park", status: "final", score: "1–1", service: "Peacock", checked: "2026-09-20T18:10:00Z" },
@@ -15,6 +15,7 @@ const variants = [
   { key: "A", name: "Matchday" },
   { key: "B", name: "Fixture board" },
   { key: "C", name: "Season timeline" },
+  { key: "D", name: "Matchday + timeline" },
 ];
 const competitions = ["All", "Premier League", "Champions League", "FA Cup"];
 const currentUrl = new URL(window.location.href);
@@ -117,11 +118,9 @@ function compactCard(match) {
   </article>`;
 }
 
-function variantA() {
+function matchdayHero() {
   const next = matches[3];
-  return `<div class="variant-a" id="top">${sampleBanner()}${basicHeader()}
-    <main>
-      <section class="a-hero" id="next">
+  return `<section class="a-hero" id="next">
         <div class="a-hero-inner">
           <div class="a-hero-copy"><p class="eyebrow">Your next match · ${next.competition}</p><div class="hero-pills">${matchPills(next)}</div>
             <h1>Liverpool <span>vs</span><br>${next.opponent}</h1>
@@ -136,7 +135,12 @@ function variantA() {
             <div class="panel-footer">Last checked ${checkedText(next)} · ${sourceButton()}</div>
           </aside>
         </div>
-      </section>
+      </section>`;
+}
+
+function variantA() {
+  return `<div class="variant-a" id="top">${sampleBanner()}${basicHeader()}
+    <main>${matchdayHero()}
       <section class="a-season section-width" id="season"><div class="section-heading"><div><p class="eyebrow">The full picture</p><h2>Season fixtures</h2><p>Scores, schedule changes, and viewing details in one place.</p></div><label class="select-label">Competition<select data-filter>${optionsMarkup()}</select></label></div>
       <div class="a-season-list">${filteredMatches().map(compactCard).join("")}</div></section>
     </main><footer class="site-footer">Illustrative design · Liverpool Match Companion</footer>
@@ -181,7 +185,7 @@ function timelineCard(match) {
   return `<article class="timeline-card ${match.status === "postponed" ? "timeline-postponed" : ""}"><div class="timeline-date"><span>${match.kickoff ? dateText(match.kickoff, { month: "short" }) : "TBA"}</span><strong>${match.kickoff ? dateText(match.kickoff, { day: "2-digit" }) : "—"}</strong></div>
     <div class="timeline-body"><div class="timeline-top"><span>${match.competition}</span>${matchPills(match)}</div><h3>${teams(match)}</h3>
       <p class="timeline-meta">${match.status === "postponed" ? "Postponed · new kickoff not confirmed yet" : `${shortDate(match)} · ${localTime(match)}`}<br>${match.venue || "Venue not confirmed yet"}</p>
-      <div class="timeline-bottom"><span>${match.status === "final" ? `Final score <strong>${match.score}</strong>` : serviceText(match)}</span>${match.service && match.status !== "final" ? serviceLink(match, "text-link") : ""}</div>
+      <div class="timeline-bottom"><span>${match.status === "final" ? `Final score <strong>${match.score}</strong>` : match.status === "postponed" ? "New kickoff pending" : "Upcoming match"}</span><span>${match.service ? serviceLink(match, "text-link") : serviceText(match)}</span></div>
       <p class="timeline-check">Last checked ${checkedText(match)} · ${sourceButton()}</p>
     </div></article>`;
 }
@@ -197,6 +201,16 @@ function variantC() {
     </main><footer class="site-footer">Illustrative design · Liverpool Match Companion</footer></div>`;
 }
 
+function variantD() {
+  const groups = Object.groupBy ? Object.groupBy(filteredMatches(), monthText) : filteredMatches().reduce((all, match) => { (all[monthText(match)] ||= []).push(match); return all; }, {});
+  return `<div class="variant-d" id="top">${sampleBanner()}${basicHeader()}
+    <main>${matchdayHero()}
+      <section class="d-season section-width" id="season"><div class="section-heading"><div><p class="eyebrow">The full picture</p><h2>Season timeline</h2><p>Every match in date order, with scores, changes, and U.S. viewing details.</p></div><label class="select-label">Competition<select data-filter>${optionsMarkup()}</select></label></div>
+        <div class="d-timeline">${Object.entries(groups).map(([month, items]) => `<section class="month-group"><h3 class="month-heading">${month}</h3><div class="month-cards">${items.map(timelineCard).join("")}</div></section>`).join("")}</div>
+      </section>
+    </main><footer class="site-footer">Illustrative design · Liverpool Match Companion</footer></div>`;
+}
+
 function renderSwitcher() {
   const prototypeLocal = ["localhost", "127.0.0.1"].includes(window.location.hostname);
   if (!prototypeLocal) { switcher.innerHTML = ""; return; }
@@ -205,7 +219,7 @@ function renderSwitcher() {
 }
 
 function render() {
-  app.innerHTML = state.variant === "B" ? variantB() : state.variant === "C" ? variantC() : variantA();
+  app.innerHTML = state.variant === "B" ? variantB() : state.variant === "C" ? variantC() : state.variant === "D" ? variantD() : variantA();
   renderSwitcher();
 }
 
