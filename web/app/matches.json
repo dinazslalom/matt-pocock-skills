@@ -1,0 +1,1234 @@
+{
+  "season": "2026–27",
+  "checkedAt": "2026-12-14T21:32:00Z",
+  "matches": [
+    {
+      "id": "pl-1",
+      "competition": "Premier League",
+      "opponent": "Newcastle United",
+      "home": false,
+      "date": "2026-08-23",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "2–2",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-2",
+      "competition": "Premier League",
+      "opponent": "Nottingham Forest",
+      "home": true,
+      "date": "2026-08-29",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "2–2",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-3",
+      "competition": "Premier League",
+      "opponent": "Ipswich Town",
+      "home": false,
+      "date": "2026-09-04",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "2–0",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "ucl-1",
+      "competition": "Champions League",
+      "opponent": "Atlético de Madrid",
+      "home": true,
+      "date": "2026-09-09",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "2–1",
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-4",
+      "competition": "Premier League",
+      "opponent": "Fulham",
+      "home": true,
+      "date": "2026-09-12",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "0–0",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "efl-3",
+      "competition": "Carabao Cup",
+      "opponent": "Tottenham Hotspur",
+      "home": true,
+      "date": "2026-09-15",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "3–1",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-5",
+      "competition": "Premier League",
+      "opponent": "Bournemouth",
+      "home": false,
+      "date": "2026-09-20",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "1–0",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-6",
+      "competition": "Premier League",
+      "opponent": "Manchester City",
+      "home": true,
+      "date": "2026-10-11",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "0–3",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "ucl-2",
+      "competition": "Champions League",
+      "opponent": "LASK",
+      "home": false,
+      "date": "2026-10-14",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "6–3",
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-7",
+      "competition": "Premier League",
+      "opponent": "Brentford",
+      "home": false,
+      "date": "2026-10-17",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "2–1",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "ucl-3",
+      "competition": "Champions League",
+      "opponent": "Villarreal",
+      "home": true,
+      "date": "2026-10-20",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "4–3",
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-8",
+      "competition": "Premier League",
+      "opponent": "Brighton",
+      "home": true,
+      "date": "2026-10-25",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "2–0",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "efl-4",
+      "competition": "Carabao Cup",
+      "opponent": "Chelsea",
+      "home": true,
+      "date": "2026-10-28",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "1–1",
+      "viewing": null,
+      "changed": null,
+      "note": "Liverpool won on penalties.",
+      "sources": [
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-9",
+      "competition": "Premier League",
+      "opponent": "Arsenal",
+      "home": true,
+      "date": "2026-11-01",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "0–1",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "ucl-4",
+      "competition": "Champions League",
+      "opponent": "Fenerbahçe",
+      "home": false,
+      "date": "2026-11-04",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "2–3",
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-10",
+      "competition": "Premier League",
+      "opponent": "Crystal Palace",
+      "home": false,
+      "date": "2026-11-08",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "3–1",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-11",
+      "competition": "Premier League",
+      "opponent": "Manchester United",
+      "home": true,
+      "date": "2026-11-22",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "4–0",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "ucl-5",
+      "competition": "Champions League",
+      "opponent": "Club Brugge",
+      "home": false,
+      "date": "2026-11-25",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "3–0",
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-12",
+      "competition": "Premier League",
+      "opponent": "Everton",
+      "home": false,
+      "date": "2026-11-29",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "1–1",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-13",
+      "competition": "Premier League",
+      "opponent": "Sunderland",
+      "home": true,
+      "date": "2026-12-02",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "2–1",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "pl-14",
+      "competition": "Premier League",
+      "opponent": "Chelsea",
+      "home": false,
+      "date": "2026-12-05",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "final",
+      "score": "0–3",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "ucl-6",
+      "competition": "Champions League",
+      "opponent": "Porto",
+      "home": true,
+      "date": "2026-12-09",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "1–2",
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-15",
+      "competition": "Premier League",
+      "opponent": "Leeds United",
+      "home": true,
+      "date": "2026-12-12",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "final",
+      "score": "0–0",
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Result and date",
+          "url": "https://www.11v11.com/teams/liverpool/option/fixtures/"
+        }
+      ]
+    },
+    {
+      "id": "efl-qf",
+      "competition": "Carabao Cup",
+      "opponent": "Bournemouth",
+      "home": true,
+      "date": "2026-12-16",
+      "kickoffUtc": "2026-12-16T20:00:00Z",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/sneak-peak/liverpool-vs-bournemouth-carabao-cup-quarterfinal-2026-how-to-watch/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "Fixture and U.S. viewing",
+          "url": "https://www.paramountplus.com/sneak-peak/liverpool-vs-bournemouth-carabao-cup-quarterfinal-2026-how-to-watch/"
+        }
+      ]
+    },
+    {
+      "id": "pl-16",
+      "competition": "Premier League",
+      "opponent": "Tottenham Hotspur",
+      "home": true,
+      "date": "2026-12-19",
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": "Kickoff updated from initial fixture list",
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        },
+        {
+          "label": "Updated kickoff",
+          "url": "https://www.liverpoolfc.com/"
+        }
+      ]
+    },
+    {
+      "id": "pl-17",
+      "competition": "Premier League",
+      "opponent": "Hull City",
+      "home": false,
+      "date": "2026-12-26",
+      "kickoffUtc": "2026-12-26T17:30:00Z",
+      "venue": "MKM Stadium",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        },
+        {
+          "label": "Updated kickoff and venue",
+          "url": "https://www.liverpoolfc.com/"
+        }
+      ]
+    },
+    {
+      "id": "pl-18",
+      "competition": "Premier League",
+      "opponent": "Aston Villa",
+      "home": false,
+      "date": "2026-12-30",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-19",
+      "competition": "Premier League",
+      "opponent": "Coventry City",
+      "home": true,
+      "date": "2027-01-02",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-20",
+      "competition": "Premier League",
+      "opponent": "Sunderland",
+      "home": false,
+      "date": "2027-01-05",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "fa-3",
+      "competition": "FA Cup",
+      "opponent": "Nottingham Forest",
+      "home": false,
+      "date": "2027-01-09",
+      "kickoffUtc": "2027-01-09T17:15:00Z",
+      "venue": "City Ground",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "FA Cup fixture details",
+          "url": "https://www.liverpoolfc.com/news/nottingham-forest-liverpool-fa-cup-third-round-fixture-details"
+        }
+      ]
+    },
+    {
+      "id": "pl-21",
+      "competition": "Premier League",
+      "opponent": "Crystal Palace",
+      "home": true,
+      "date": "2027-01-16",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "ucl-7",
+      "competition": "Champions League",
+      "opponent": "Inter",
+      "home": false,
+      "date": "2027-01-19",
+      "kickoffUtc": "2027-01-19T20:00:00Z",
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-22",
+      "competition": "Premier League",
+      "opponent": "Manchester United",
+      "home": false,
+      "date": "2027-01-23",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "ucl-8",
+      "competition": "Champions League",
+      "opponent": "Lens",
+      "home": true,
+      "date": "2027-01-27",
+      "kickoffUtc": "2027-01-27T20:00:00Z",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": {
+        "service": "Paramount+",
+        "url": "https://www.paramountplus.com/",
+        "sourceUrl": "https://www.paramountplus.com/shows/uefa-champions-league/"
+      },
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "UEFA fixtures and results",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--2026-27-champions-league-fixtures-and-results-by-team/"
+        },
+        {
+          "label": "U.S. viewing",
+          "url": "https://www.paramountplus.com/shows/uefa-champions-league/"
+        }
+      ]
+    },
+    {
+      "id": "pl-23",
+      "competition": "Premier League",
+      "opponent": "Everton",
+      "home": true,
+      "date": "2027-01-30",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-24",
+      "competition": "Premier League",
+      "opponent": "Arsenal",
+      "home": false,
+      "date": "2027-02-06",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-25",
+      "competition": "Premier League",
+      "opponent": "Coventry City",
+      "home": false,
+      "date": "2027-02-10",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-26",
+      "competition": "Premier League",
+      "opponent": "Hull City",
+      "home": true,
+      "date": "2027-02-20",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-27",
+      "competition": "Premier League",
+      "opponent": "Tottenham Hotspur",
+      "home": false,
+      "date": "2027-02-27",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-28",
+      "competition": "Premier League",
+      "opponent": "Aston Villa",
+      "home": true,
+      "date": "2027-03-03",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-29",
+      "competition": "Premier League",
+      "opponent": "Ipswich Town",
+      "home": true,
+      "date": "2027-03-13",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-30",
+      "competition": "Premier League",
+      "opponent": "Fulham",
+      "home": false,
+      "date": "2027-03-20",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-31",
+      "competition": "Premier League",
+      "opponent": "Newcastle United",
+      "home": true,
+      "date": "2027-04-10",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-32",
+      "competition": "Premier League",
+      "opponent": "Nottingham Forest",
+      "home": false,
+      "date": "2027-04-17",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-33",
+      "competition": "Premier League",
+      "opponent": "Leeds United",
+      "home": false,
+      "date": "2027-04-24",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-34",
+      "competition": "Premier League",
+      "opponent": "Chelsea",
+      "home": true,
+      "date": "2027-05-01",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-35",
+      "competition": "Premier League",
+      "opponent": "Manchester City",
+      "home": false,
+      "date": "2027-05-08",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-36",
+      "competition": "Premier League",
+      "opponent": "Brentford",
+      "home": true,
+      "date": "2027-05-15",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-37",
+      "competition": "Premier League",
+      "opponent": "Brighton",
+      "home": false,
+      "date": "2027-05-23",
+      "kickoffUtc": null,
+      "venue": null,
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    },
+    {
+      "id": "pl-38",
+      "competition": "Premier League",
+      "opponent": "Bournemouth",
+      "home": true,
+      "date": "2027-05-30",
+      "kickoffUtc": null,
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null,
+      "viewing": null,
+      "changed": null,
+      "note": null,
+      "sources": [
+        {
+          "label": "OpenFootball fixture data (CC0)",
+          "url": "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+        },
+        {
+          "label": "Current club fixture list",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures"
+        }
+      ]
+    }
+  ]
+}
